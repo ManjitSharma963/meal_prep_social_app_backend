@@ -5,6 +5,7 @@ C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\ExpenseCategory.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\controller\IngredientController.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\InventoryItemRequest.java
+C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\exception\GlobalExceptionHandler.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\service\UserDetailsServiceImpl.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\Expense.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\Recipe.java
@@ -12,6 +13,7 @@ C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\Nutrition.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\RoleName.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\service\RecipeService.java
+C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\InventoryTransaction.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\Step.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\InventorySummaryResponse.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\Staff.java
@@ -19,10 +21,13 @@ C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\BusinessStatus.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\InventoryStatus.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\service\DataInitializationService.java
+C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\service\InventoryDeductionService.java
+C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\controller\CorsTestController.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\StaffRequest.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\Role.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\OrderItemSummary.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\Order.java
+C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\repository\InventoryTransactionRepository.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\repository\OrderRepository.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\ReceiptResponse.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\FoodItem.java
@@ -36,7 +41,6 @@ C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\repository\NutritionRepository.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\OrderItemRequest.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\repository\BusinessRepository.java
-C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\controller\AuthController.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\controller\RecipeController.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\FoodItemRequest.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\Ingredient.java
@@ -71,7 +75,9 @@ C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\service\BusinessService.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\RecipeListRequest.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\entity\DifficultyLevel.java
+C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\config\SwaggerConfig.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\ExpenseRequest.java
+C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\controller\InventoryTransactionController.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\service\InventoryService.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\util\DatabaseCleanupUtil.java
 C:\Users\Manjit\Meal Prep Social App\meal_prep_social_app_backend\src\main\java\com\mealprep\dto\RecipeRequest.java

@@ -10,7 +10,6 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/admin/data")
-@CrossOrigin(origins = "*")
 public class DataClearController {
     
     @Autowired

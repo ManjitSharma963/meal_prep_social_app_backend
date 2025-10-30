@@ -20,6 +20,9 @@ public interface InventoryItemRepository extends JpaRepository<InventoryItem, Lo
     
     Optional<InventoryItem> findByProductIdAndBusinessId(String productId, Long businessId);
     
+    // Find by name (case insensitive) and business ID
+    Optional<InventoryItem> findByNameIgnoreCaseAndBusinessId(String name, Long businessId);
+    
     List<InventoryItem> findByStatus(InventoryStatus status);
     
     List<InventoryItem> findByStatusAndBusinessId(InventoryStatus status, Long businessId);
@@ -36,7 +39,6 @@ public interface InventoryItemRepository extends JpaRepository<InventoryItem, Lo
     
     @Query("SELECT COUNT(i) FROM InventoryItem i WHERE i.status = :status")
     Long countByStatus(@Param("status") InventoryStatus status);
-    
     @Query("SELECT COUNT(i) FROM InventoryItem i WHERE i.status = :status AND i.business.id = :businessId")
     Long countByStatusAndBusinessId(@Param("status") InventoryStatus status, @Param("businessId") Long businessId);
     

@@ -282,6 +282,11 @@ public class InventoryService {
             request.getType()
         );
         
+        // Set low stock threshold if provided
+        if (request.getLowStockThreshold() != null) {
+            item.setLowStockThreshold(request.getLowStockThreshold());
+        }
+        
         // Assign business to the item
         Business business = new Business();
         business.setId(businessId);
@@ -314,6 +319,7 @@ public class InventoryService {
         item.setStock(request.getStock());
         item.setUnit(request.getUnit());
         item.setType(request.getType());
+        item.setLowStockThreshold(request.getLowStockThreshold());
         
         return inventoryItemRepository.save(item);
     }

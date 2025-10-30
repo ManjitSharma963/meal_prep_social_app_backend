@@ -33,6 +33,9 @@ public class OrderService {
     @Autowired
     private JwtUtils jwtUtils;
     
+    @Autowired
+    private InventoryDeductionService inventoryDeductionService;
+    
     // Get current business ID from JWT token
     private Long getCurrentBusinessId() {
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
@@ -81,7 +84,18 @@ public class OrderService {
         savedOrder.setOrderItems(orderItems);
 
         // Save the order again to persist the order items
-        return orderRepository.save(savedOrder);
+        Order finalOrder = orderRepository.save(savedOrder);
+        
+        // Automatically deduct inventory for this order
+        try {
+            inventoryDeductionService.deductInventoryForOrder(finalOrder);
+            System.out.println("Inventory automatically deducted for order #" + finalOrder.getId());
+        } catch (Exception e) {
+            System.err.println("Error deducting inventory for order #" + finalOrder.getId() + ": " + e.getMessage());
+            // Don't fail the order creation if inventory deduction fails
+        }
+        
+        return finalOrder;
     }
 
     // Get order by ID (only if it belongs to current business)

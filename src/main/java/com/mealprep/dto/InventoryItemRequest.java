@@ -32,6 +32,9 @@ public class InventoryItemRequest {
     
     private String status;
     
+    @PositiveOrZero(message = "Low stock threshold must be zero or positive")
+    private BigDecimal lowStockThreshold;
+    
     // Constructors
     public InventoryItemRequest() {}
     
@@ -65,4 +68,7 @@ public class InventoryItemRequest {
     
     public String getStatus() { return status; }
     public void setStatus(String status) { this.status = status; }
+    
+    public BigDecimal getLowStockThreshold() { return lowStockThreshold; }
+    public void setLowStockThreshold(BigDecimal lowStockThreshold) { this.lowStockThreshold = lowStockThreshold; }
 }

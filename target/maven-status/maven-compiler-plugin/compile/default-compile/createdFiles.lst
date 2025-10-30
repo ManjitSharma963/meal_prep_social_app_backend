@@ -1,4 +1,5 @@
 com\mealprep\dto\RecipeListRequest.class
+com\mealprep\controller\InventoryTransactionController.class
 com\mealprep\dto\ExpenseSummaryResponse$CategorySummary.class
 com\mealprep\dto\InventorySummaryResponse.class
 com\mealprep\config\ExpenseCategoryDeserializer.class
@@ -15,13 +16,16 @@ com\mealprep\entity\Order.class
 com\mealprep\entity\Expense.class
 com\mealprep\service\AuthenticationService.class
 com\mealprep\dto\OrderRequest.class
+com\mealprep\exception\GlobalExceptionHandler$ErrorResponse.class
 com\mealprep\dto\RecipeSummary.class
+com\mealprep\service\InventoryDeductionService.class
 com\mealprep\repository\OrderItemRepository.class
 com\mealprep\util\DatabaseCleanupUtil.class
 com\mealprep\service\RecipeService.class
 com\mealprep\controller\AuthControllerV2.class
 com\mealprep\service\InventoryService.class
 com\mealprep\repository\FoodItemRepository.class
+com\mealprep\config\SwaggerConfig.class
 com\mealprep\dto\FoodItemRequest.class
 com\mealprep\dto\ShoppingListResponse.class
 com\mealprep\entity\Nutrition.class
@@ -34,13 +38,13 @@ com\mealprep\dto\ReceiptResponse.class
 com\mealprep\controller\OrderController.class
 com\mealprep\dto\ExpenseSummaryResponse.class
 com\mealprep\entity\Role.class
+com\mealprep\repository\InventoryTransactionRepository.class
 com\mealprep\repository\RecipeRepository.class
 com\mealprep\dto\LoginRequest.class
 com\mealprep\controller\DataClearController.class
 com\mealprep\service\UserDetailsServiceImpl.class
 com\mealprep\entity\Step.class
 com\mealprep\entity\BusinessStatus.class
-com\mealprep\controller\AuthController.class
 com\mealprep\RecipeServiceApplication.class
 com\mealprep\entity\PaymentStatus.class
 com\mealprep\repository\IngredientRepository.class
@@ -55,6 +59,7 @@ com\mealprep\service\BusinessService.class
 com\mealprep\service\DataInitializationService.class
 com\mealprep\repository\StepRepository.class
 com\mealprep\entity\StaffStatus.class
+com\mealprep\exception\GlobalExceptionHandler.class
 com\mealprep\dto\ExpenseRequest.class
 com\mealprep\dto\RecipeRequest.class
 com\mealprep\dto\StepRequest.class
@@ -86,9 +91,11 @@ com\mealprep\repository\BusinessRepository.class
 com\mealprep\dto\OrderSummary.class
 com\mealprep\config\DifficultyLevelDeserializer.class
 com\mealprep\dto\StaffRequest.class
+com\mealprep\entity\InventoryTransaction.class
 com\mealprep\entity\Recipe.class
 com\mealprep\service\ExpenseService.class
 com\mealprep\service\FoodItemService.class
 com\mealprep\dto\NutritionRequest.class
+com\mealprep\controller\CorsTestController.class
 com\mealprep\dto\InventoryItemRequest.class
 com\mealprep\config\JacksonConfig.class

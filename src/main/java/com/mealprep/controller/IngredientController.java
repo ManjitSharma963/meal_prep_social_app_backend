@@ -12,7 +12,6 @@ import java.util.Optional;
 
 @RestController
 @RequestMapping("/ingredients")
-@CrossOrigin(origins = "*", maxAge = 3600)
 public class IngredientController {
     
     @Autowired

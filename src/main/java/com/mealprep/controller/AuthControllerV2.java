@@ -16,7 +16,6 @@ import java.util.Set;
 
 @RestController
 @RequestMapping("/auth")
-@CrossOrigin(origins = "*", maxAge = 3600)
 public class AuthControllerV2 {
     
     @Autowired

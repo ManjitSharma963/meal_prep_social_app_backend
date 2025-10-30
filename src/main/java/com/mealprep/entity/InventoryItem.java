@@ -41,9 +41,9 @@ public class InventoryItem {
     
     @NotNull(message = "Stock is required")
     @PositiveOrZero(message = "Stock must be zero or positive")
-    @DecimalMax(value = "999999.99", message = "Stock must not exceed 999999.99")
-    @Digits(integer = 6, fraction = 2, message = "Stock must have at most 6 integer digits and 2 decimal places")
-    @Column(nullable = false, precision = 10, scale = 2)
+    @DecimalMax(value = "999999.999", message = "Stock must not exceed 999999.999")
+    @Digits(integer = 6, fraction = 3, message = "Stock must have at most 6 integer digits and 3 decimal places")
+    @Column(nullable = false, precision = 10, scale = 3)
     @JsonProperty("stock")
     private BigDecimal stock;
     
@@ -65,6 +65,13 @@ public class InventoryItem {
     @Column(nullable = false)
     @JsonProperty("status")
     private InventoryStatus status;
+    
+    @PositiveOrZero(message = "Low stock threshold must be zero or positive")
+    @DecimalMax(value = "999999.999", message = "Low stock threshold must not exceed 999999.999")
+    @Digits(integer = 6, fraction = 3, message = "Low stock threshold must have at most 6 integer digits and 3 decimal places")
+    @Column(name = "low_stock_threshold", precision = 10, scale = 3)
+    @JsonProperty("lowStockThreshold")
+    private BigDecimal lowStockThreshold;
     
     @Column(name = "created_at")
     private LocalDateTime createdAt;
@@ -129,6 +136,9 @@ public class InventoryItem {
     
     public Business getBusiness() { return business; }
     public void setBusiness(Business business) { this.business = business; }
+    
+    public BigDecimal getLowStockThreshold() { return lowStockThreshold; }
+    public void setLowStockThreshold(BigDecimal lowStockThreshold) { this.lowStockThreshold = lowStockThreshold; }
     
     @PreUpdate
     public void preUpdate() {

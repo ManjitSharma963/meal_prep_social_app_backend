@@ -56,10 +56,24 @@ public class WebSecurityConfig {
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration configuration = new CorsConfiguration();
-        configuration.setAllowedOriginPatterns(Arrays.asList("*"));
-        configuration.setAllowedMethods(Arrays.asList("GET", "POST", "PUT", "DELETE", "OPTIONS"));
+        
+        // Allow ALL origins for development (global access)
+        configuration.setAllowedOriginPatterns(Arrays.asList("*","http://localhost:3000","http://localhost:3001"));
+        
+        // Allow all methods
+        configuration.setAllowedMethods(Arrays.asList("GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"));
+        
+        // Allow all headers
         configuration.setAllowedHeaders(Arrays.asList("*"));
+        
+        // Allow credentials (important for JWT)
         configuration.setAllowCredentials(true);
+        
+        // Expose headers that the frontend might need
+        configuration.setExposedHeaders(Arrays.asList("Authorization", "Content-Type"));
+        
+        // Cache preflight response for 1 hour
+        configuration.setMaxAge(3600L);
         
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
         source.registerCorsConfiguration("/**", configuration);
@@ -74,6 +88,7 @@ public class WebSecurityConfig {
             .authorizeHttpRequests(auth -> 
                 auth.requestMatchers("/api/auth/**").permitAll()
                     .requestMatchers("/auth/**").permitAll()
+                    .requestMatchers("/test/**").permitAll()
                     .requestMatchers("/admin/fix-database").permitAll()
                     .requestMatchers("/admin/cleanup-database").permitAll()
                     .requestMatchers("/recipes/health").permitAll()
